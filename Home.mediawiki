@@ -1,41 +1,60 @@
+= Info =
 Custom maps, themes & so on - copy folders into <code>~/.hedgewars/Data/</code> 
 
-=== /Themes/ ===
-* Chaos Theme
-* Chaoscat
-* 34C3
+= Themes =
+
+== Chaos Theme ==
+[[https://wiki.c3d2.de/w/images/thumb/8/81/Hedgewars_Chaos_Theme.png/500px-Hedgewars_Chaos_Theme.png|alt=Preview]]
 
 
-=== /Maps/ ===
-* Chaosmap
-* 34C3
+== Chaoscat Theme ==
+[[https://wiki.c3d2.de/w/images/thumb/7/77/Chaoscat_theme.png/500px-Chaoscat_theme.png|alt=Preview]]
 
-=== Hats ===
+Background: [https://ptrace.fefe.de/fpalm30c3.jpg source]
+
+== 34C3 ==
+coming soon
+
+Background: [https://brezn.muc.ccc.de/~gigo/31c3tunnel.jpg source]
+
+= Maps =
+
+== Chaosmap ==
+[[https://wiki.c3d2.de/w/images/thumb/8/8c/Chaosmap.png/500px-Chaosmap.png|alt=Preview]]
+
+Background: [https://ptrace.fefe.de/fpalm30c3.jpg source]
+
+== 34C3 ==
+coming soon
+
+= Hats =
 * Tinfoilhat
 * Trollface
 * Anonmask
 
-=== Flags ===
+= Flags =
 * C3D2
 * Pesthörnchen
 * Chaosknoten
 
-=== Graves ===
+= Graves =
 * Glitch
 * Zankapfel
 * Phasenprüfer
 
-=== Voicepack ===
+= Voicepack =
 * chaos (sächsisch, Stoll, Ronny) - unfinished!
 
-=== /Music/ ===
+= Music =
 * [https://media.sixtopia.net/ccc/pausenmusik/01_Machine_Lullaby_BCC_Pausenmukke_(1h_Loop).ogg lullaby.ogg]
-* [https://archive.org/download/JeopardyTheme/Jeopardy.ogg jeopardy.ogg]
+* [https://archive.org/download/JeopardyTheme/Jeopardy.ogg jeopardy.ogg] for Sudden Death
 
-=== Weapons ===
-* Fefe-Bomb (Airbomb)
+= Weapons =
 
-== Links ==
+== Fefedrop (Airbomb) ==
+[[https://wiki.c3d2.de/w/images/thumb/7/7d/Fefebomb.png/500px-Fefebomb.png|alt=Preview]]
+
+= Links =
 * [https://hedgewars.org/]
 * [https://www.hedgewars.org/kb/ How to create themes, maps, hats, flags, graves, voices]
 
