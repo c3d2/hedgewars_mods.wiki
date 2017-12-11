@@ -1,9 +1,3 @@
-= Info =
-Custom maps, themes & so on.
-
-Install the mods 
-<code>git clone https://github.com/c3d2/hedgewars_mods ~/.hedgewars/Data/</code> 
-
 = Themes =
 
 == Chaos Theme ==
