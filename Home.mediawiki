@@ -1,0 +1,41 @@
+Custom maps, themes & so on - copy folders into <code>~/.hedgewars/Data/</code> 
+
+=== /Themes/ ===
+* Chaos Theme
+* Chaoscat
+* 34C3
+
+
+=== /Maps/ ===
+* Chaosmap
+* 34C3
+
+=== Hats ===
+* Tinfoilhat
+* Trollface
+* Anonmask
+
+=== Flags ===
+* C3D2
+* Pesthörnchen
+* Chaosknoten
+
+=== Graves ===
+* Glitch
+* Zankapfel
+* Phasenprüfer
+
+=== Voicepack ===
+* chaos (sächsisch, Stoll, Ronny) - unfinished!
+
+=== /Music/ ===
+* [https://media.sixtopia.net/ccc/pausenmusik/01_Machine_Lullaby_BCC_Pausenmukke_(1h_Loop).ogg lullaby.ogg]
+* [https://archive.org/download/JeopardyTheme/Jeopardy.ogg jeopardy.ogg]
+
+=== Weapons ===
+* Fefe-Bomb (Airbomb)
+
+== Links ==
+* [https://hedgewars.org/]
+* [https://www.hedgewars.org/kb/ How to create themes, maps, hats, flags, graves, voices]
+
